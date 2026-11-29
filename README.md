@@ -3,6 +3,12 @@ Date 09/12/26  Unification from a Single Warped Throat: The VINES Framework
 Unification-from-a-Single-Warped-Throat-The-VINES-Framework © 2024 by Terry Vines is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
 [VINES_Framework_Whitepaper-v2.pdf](https://github.com/user-attachments/files/35580575/VINES_Framework_Whitepaper-v2.pdf)  and 
 [VINES_Framework_Math_Companion.pdf](https://github.com/user-attachments/files/35581848/VINES_Framework_Math_Companion.pdf)
+[Unified_String_Cosmology_Phenomenology_Monograph.pdf](https://github.com/user-attachments/files/35582824/Unified_String_Cosmology_Phenomenology_Monograph.pdf)
+[Unified_String_Cosmology_Phenomenology_Monograph_v3.pdf](https://github.com/user-attachments/files/35582828/Unified_String_Cosmology_Phenomenology_Monograph_v3.pdf)
+[Unified_String_Cosmology_Phenomenology_Monograph_v2.pdf](https://github.com/user-attachments/files/35582826/Unified_String_Cosmology_Phenomenology_Monograph_v2.pdf)
+
+
+
 Unification from a Single Warped Throat: The VINES
 Framework
 By Terry Vines
